@@ -1,1 +1,8 @@
-Welcome to the SmartChair wiki!
+Welcome to the Smart Chair Project powered by CaDS (HAW Hamburg)!
+Please try to use english language and try to keep it short.
+
+## Communication Protocols
+[[Protocols]]
+
+## Sensors
+[[Sensors]]
