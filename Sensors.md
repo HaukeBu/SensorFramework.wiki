@@ -10,4 +10,4 @@ All schematics are made with www.draw.io.
 
 [Schematic as PDF](sensors/pdfs/analog_measurements.pdf)
 
-![Schematic as PDF](sensors/pdfs/analog_measurements.png)
+![Schematic](sensors/pictures/analog_measurements.png)
