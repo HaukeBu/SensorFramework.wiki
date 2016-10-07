@@ -1,4 +1,4 @@
-Welcome to the Smart Chair Project powered by CaDS (HAW Hamburg)!
+Wiki with first documents and definitions.
 Please try to use english language and try to keep it short.
 
 ## Communication Protocols
