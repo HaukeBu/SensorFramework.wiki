@@ -6,8 +6,8 @@ All schematics are made with www.draw.io.
 ## **Architecture**
 
 ### **Timing**
-Die Messung der 16 analogen Sensoren dauert Durchschnittlich ***10ms***.
-Das messen Der Themperatur dauert aufgrund des ZACWire Protokolls ***35ms***.
+It takes ***10ms*** to messure the 16 analog Sensors .
+To read the themperature from the Sensor via ZACWire takes ***35ms***.
 
 ## **Analog Measurements**
 [Schematic as XML](sensors/schematics/analog_measurements.xml)
