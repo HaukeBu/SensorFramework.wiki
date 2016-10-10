@@ -7,7 +7,7 @@ For the communication we use a JSON formatted string with the following format.
 ```
 {
   "version":Integer,
-  "sensor":"String",
+  "sensortype":"String",
   "values":[
     {
       "id":Integer,
